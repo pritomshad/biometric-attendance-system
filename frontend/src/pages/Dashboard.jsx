@@ -10,7 +10,7 @@ const Dashboard = () => {
     useEffect(() => {
         const fetchClasses = async () => {
             try {
-                const response = await axios.get('http://localhost:8000/classes');
+                const response = await axios.get(`${import.meta.env.VITE_API_URL}/classes`);
                 setClasses(response.data);
             } catch (error) {
                 console.error('Error fetching classes:', error);

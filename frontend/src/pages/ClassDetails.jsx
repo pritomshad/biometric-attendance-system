@@ -12,7 +12,7 @@ const ClassDetails = () => {
     useEffect(() => {
         const fetchAttendance = async () => {
             try {
-                const response = await axios.get(`http://localhost:8000/attendance/${classId}`);
+                const response = await axios.get(`${import.meta.env.VITE_API_URL}/attendance/${classId}`);
                 setAttendanceData(response.data);
                 processAttendanceData(response.data);
             } catch (error) {
