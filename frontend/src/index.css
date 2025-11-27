@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme {
+    --color-forest-50: #f2fcf5;
+    --color-forest-100: #e1f8e8;
+    --color-forest-200: #c3eed2;
+    --color-forest-300: #94deb3;
+    --color-forest-400: #5cc58f;
+    --color-forest-500: #36a672;
+    --color-forest-600: #268559;
+    --color-forest-700: #206a49;
+    --color-forest-800: #1d543c;
+    --color-forest-900: #194533;
+    --color-forest-950: #0d271d;
+}
+
+body {
+    @apply bg-forest-50 text-forest-900;
+}
